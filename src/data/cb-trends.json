@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-01T02:01:14Z",
+  "generated_at": "2026-12-01T03:01:18Z",
   "gender": "f",
-  "hours_covered": 23.8,
-  "snapshots": 98,
-  "rooms_seen": 9368,
+  "hours_covered": 24.0,
+  "snapshots": 99,
+  "rooms_seen": 9449,
   "preliminary": false,
   "live": {
-    "generated_at": "2026-12-01T02:01:09Z",
-    "rooms_online": 731,
-    "rooms_public": 634,
-    "pct_private": 13.3
+    "generated_at": "2026-12-01T03:01:13Z",
+    "rooms_online": 730,
+    "rooms_public": 630,
+    "pct_private": 13.7
   },
   "trending_tags": [
     {
+      "tag": "arab",
+      "avg_users_recent": 6182,
+      "growth_pct": 3974.3
+    },
+    {
       "tag": "jeans",
-      "avg_users_recent": 1375,
-      "growth_pct": 3122.7
+      "avg_users_recent": 1654,
+      "growth_pct": 3712.4
     },
     {
       "tag": "nonude",
-      "avg_users_recent": 1033,
-      "growth_pct": 2384.0
-    },
-    {
-      "tag": "bigclit",
-      "avg_users_recent": 3110,
-      "growth_pct": 2094.7
+      "avg_users_recent": 1138,
+      "growth_pct": 2569.2
     }
   ],
   "best_hours_utc": [
@@ -39,11 +39,11 @@
     },
     {
       "hour": 2,
-      "score": 66
+      "score": 61
     },
     {
       "hour": 3,
-      "score": 74
+      "score": 71
     },
     {
       "hour": 4,
@@ -129,18 +129,13 @@
   "top_tags": [
     {
       "tag": "bisexual",
-      "avg_users": 9710,
-      "rooms": 10
+      "avg_users": 9468,
+      "rooms": 9
     },
     {
       "tag": "bigbutt",
-      "avg_users": 9142,
-      "rooms": 11
-    },
-    {
-      "tag": "arab",
-      "avg_users": 5036,
-      "rooms": 11
+      "avg_users": 9295,
+      "rooms": 12
     },
     {
       "tag": "student",
@@ -148,114 +143,119 @@
       "rooms": 11
     },
     {
+      "tag": "arab",
+      "avg_users": 4708,
+      "rooms": 11
+    },
+    {
       "tag": "curly",
-      "avg_users": 4613,
+      "avg_users": 4677,
       "rooms": 13
     },
     {
       "tag": "tiny",
-      "avg_users": 3671,
+      "avg_users": 3614,
       "rooms": 9
     },
     {
       "tag": "creampie",
-      "avg_users": 2976,
+      "avg_users": 2953,
       "rooms": 17
     },
     {
+      "tag": "nude",
+      "avg_users": 2880,
+      "rooms": 34
+    },
+    {
       "tag": "bigbooty",
-      "avg_users": 2917,
+      "avg_users": 2811,
       "rooms": 22
     },
     {
-      "tag": "nude",
-      "avg_users": 2907,
-      "rooms": 31
-    },
-    {
-      "tag": "english",
-      "avg_users": 2420,
-      "rooms": 6
-    },
-    {
       "tag": "aussie",
-      "avg_users": 2341,
+      "avg_users": 2357,
       "rooms": 27
     },
     {
+      "tag": "english",
+      "avg_users": 2300,
+      "rooms": 6
+    },
+    {
       "tag": "cumshow",
-      "avg_users": 2295,
-      "rooms": 40
+      "avg_users": 2245,
+      "rooms": 39
     },
     {
       "tag": "fuck",
-      "avg_users": 2239,
+      "avg_users": 2223,
       "rooms": 14
     },
     {
       "tag": "smile",
-      "avg_users": 2161,
-      "rooms": 33
-    },
-    {
-      "tag": "twerk",
-      "avg_users": 2146,
-      "rooms": 72
+      "avg_users": 2172,
+      "rooms": 32
     },
     {
       "tag": "ohmibod",
-      "avg_users": 2112,
+      "avg_users": 2126,
       "rooms": 17
     },
     {
-      "tag": "lush",
-      "avg_users": 1946,
-      "rooms": 214
-    },
-    {
-      "tag": "sensual",
-      "avg_users": 1924,
-      "rooms": 45
-    },
-    {
-      "tag": "19",
-      "avg_users": 1891,
-      "rooms": 20
-    },
-    {
-      "tag": "blond",
-      "avg_users": 1874,
-      "rooms": 19
-    },
-    {
-      "tag": "brunette",
-      "avg_users": 1836,
-      "rooms": 197
+      "tag": "twerk",
+      "avg_users": 1954,
+      "rooms": 73
     },
     {
       "tag": "erotic",
-      "avg_users": 1818,
-      "rooms": 74
+      "avg_users": 1898,
+      "rooms": 71
+    },
+    {
+      "tag": "sensual",
+      "avg_users": 1878,
+      "rooms": 47
+    },
+    {
+      "tag": "lush",
+      "avg_users": 1875,
+      "rooms": 221
+    },
+    {
+      "tag": "19",
+      "avg_users": 1856,
+      "rooms": 21
+    },
+    {
+      "tag": "brunette",
+      "avg_users": 1827,
+      "rooms": 198
+    },
+    {
+      "tag": "blond",
+      "avg_users": 1797,
+      "rooms": 20
     },
     {
       "tag": "domi",
-      "avg_users": 1692,
-      "rooms": 93
+      "avg_users": 1626,
+      "rooms": 95
     },
     {
       "tag": "fit",
-      "avg_users": 1600,
+      "avg_users": 1531,
       "rooms": 167
     },
     {
-      "tag": "kinky",
-      "avg_users": 1473,
-      "rooms": 116
+      "tag": "fatpussy",
+      "avg_users": 1349,
+      "rooms": 10
     },
     {
-      "tag": "fatpussy",
-      "avg_users": 1435,
-      "rooms": 10
+      "tag": "kinky",
+      "avg_users": 1263,
+      "rooms": 119
     },
     {
       "tag": "strip",
@@ -264,239 +264,239 @@
     },
     {
       "tag": "oil",
-      "avg_users": 1191,
-      "rooms": 41
+      "avg_users": 1133,
+      "rooms": 40
     },
     {
       "tag": "naughty",
-      "avg_users": 1189,
-      "rooms": 121
+      "avg_users": 1112,
+      "rooms": 126
     },
     {
-      "tag": "flexible",
-      "avg_users": 1178,
-      "rooms": 53
+      "tag": "tease",
+      "avg_users": 1033,
+      "rooms": 336
     }
   ],
   "top_titles": [
     {
-      "avg_users": 7443,
-      "subject": "CHILL SUNDAY - Goal: 🌟 SQUIRT 🌟 [2478 tokens left] #hairy #asian #squirt #bigboobs #latina"
-    },
-    {
-      "avg_users": 7149,
+      "avg_users": 7087,
       "subject": "💦 𝑫𝒓𝒐𝒑𝒔 𝒐𝒇 𝒑𝒍𝒆𝒂𝒔𝒖𝒓𝒆 𝒘𝒊𝒕𝒉  31 - 81 - 151 - 555 - 1001 💦 - Goal: MAKE ME SQUIRT!  #squirt #latina #asian #anal #teen"
     },
     {
-      "avg_users": 6944,
+      "avg_users": 7010,
       "subject": "✨ #lovense #latina #twerk #bigass #bigtits"
     },
     {
-      "avg_users": 6307,
+      "avg_users": 6587,
+      "subject": "CHILL SUNDAY - Goal: 🌟 SQUIRT 🌟 [2478 tokens left] #hairy #asian #squirt #bigboobs #latina"
+    },
+    {
+      "avg_users": 6244,
       "subject": "☆"
     },
     {
-      "avg_users": 6303,
+      "avg_users": 6240,
       "subject": "GOAL: riding my huge dildo :D yay! #new"
     },
     {
-      "avg_users": 5405,
+      "avg_users": 5351,
       "subject": "#bigboobs #bigass #teen #natural #young -- Current Goal: 🤍Dildo in  ass once countdown reaches zero -- Next Goal: 🤍One f"
     },
     {
-      "avg_users": 5265,
-      "subject": "🫦 pillow ride to make me wet and horny #new #18 #brunette #petite [439 tokens remaining]"
-    },
-    {
-      "avg_users": 5202,
-      "subject": "Help my dream come true! Make me HAPPY! <3 [9731 tokens left] Sweet doll 🍓 #new #lovense #young #brunette"
-    },
-    {
-      "avg_users": 5043,
-      "subject": "Ticket Show: CUM TOGETHER  (500 tokens)"
-    },
-    {
-      "avg_users": 4758,
-      "subject": "Disney Princess <3 - Multi-Goal :  ⭐BIG SQUIRT⭐ #asian #lovense #squirt #teen #shy"
-    },
-    {
-      "avg_users": 4732,
-      "subject": "Imagine #bigass #latina is in your room, what would you do?? #squirt #teen #lovense"
-    },
-    {
-      "avg_users": 4692,
-      "subject": "Special levels 222 * 444 * 888 * 1234 - Multi-Goal :   ❤️secret show❤️ #18 #young #teen #petite #student"
-    },
-    {
-      "avg_users": 4686,
-      "subject": "🏁 ALL GOALS REACHED! 🎉 #asian #bigboobs #teen #natual #lovense"
-    },
-    {
-      "avg_users": 4245,
-      "subject": "Welcome to Wonderland - Goal: go to rest [555 tokens left] #cosplay #ahegao #natural #cum  #18"
-    },
-    {
-      "avg_users": 4200,
+      "avg_users": 5319,
       "subject": "Shena_nomy's room"
     },
     {
-      "avg_users": 4117,
+      "avg_users": 5212,
+      "subject": "🫦 pillow ride to make me wet and horny #new #18 #brunette #petite [439 tokens remaining]"
+    },
+    {
+      "avg_users": 5150,
+      "subject": "Help my dream come true! Make me HAPPY! <3 [9731 tokens left] Sweet doll 🍓 #new #lovense #young #brunette"
+    },
+    {
+      "avg_users": 5059,
+      "subject": "Disney Princess <3 - Multi-Goal :  ⭐BIG SQUIRT⭐ #asian #lovense #squirt #teen #shy"
+    },
+    {
+      "avg_users": 4992,
+      "subject": "Ticket Show: CUM TOGETHER  (500 tokens)"
+    },
+    {
+      "avg_users": 4685,
+      "subject": "Imagine #bigass #latina is in your room, what would you do?? #squirt #teen #lovense"
+    },
+    {
+      "avg_users": 4644,
+      "subject": "Special levels 222 * 444 * 888 * 1234 - Multi-Goal :   ❤️secret show❤️ #18 #young #teen #petite #student"
+    },
+    {
+      "avg_users": 4639,
+      "subject": "🏁 ALL GOALS REACHED! 🎉 #asian #bigboobs #teen #natual #lovense"
+    },
+    {
+      "avg_users": 4202,
+      "subject": "Welcome to Wonderland - Goal: go to rest [555 tokens left] #cosplay #ahegao #natural #cum  #18"
+    },
+    {
+      "avg_users": 4075,
       "subject": "55-111-333 fave patterns ♥ 1111 - show your appreciation"
     },
     {
-      "avg_users": 3842,
+      "avg_users": 3803,
       "subject": "pillow ride💕 #new #bisexual #blonde #bigbutt [739 tokens remaining]"
     },
     {
-      "avg_users": 3746,
+      "avg_users": 3708,
       "subject": "🥵NEW VIDEO IN PROFILE!!🥵 PVT OPEN!! The best ass on CB is here ♥ #18 #squirt #teen #lovense #shy - Goal reached!"
     },
     {
-      "avg_users": 3661,
+      "avg_users": 3624,
       "subject": "❤️ CUM SHOW❤️Fav patterns 33/111/222/333 🎯 My first blowjob in public [2599 tokens left] #teen #bigass #blonde #bigboobs"
     },
     {
-      "avg_users": 3632,
+      "avg_users": 3595,
       "subject": "shes baaaack!!!<3 lush and domi play @pepperxminthe - Goal: dolce goal [923 tokens left] #squirt #creampie #lovense #lus"
     },
     {
-      "avg_users": 3575,
+      "avg_users": 3538,
       "subject": "SMOKING CIGARETTES AND WATCHING CAPTAIN KANGAROO. #natural #hush #tease #domi #british"
     },
     {
-      "avg_users": 3565,
-      "subject": "💦🍆Moaning Monday🍆💦 | 🤍🩵 OF IN BIIOOO!!! 🩵🤍 #kinky #young #new #18 #blonde"
-    },
-    {
-      "avg_users": 3490,
+      "avg_users": 3455,
       "subject": "hiiii i missed you:  shower show  1542 remaining to goal! #teen #18 #brunette #nude #butt"
     },
     {
-      "avg_users": 3458,
-      "subject": "RUB KITTY CLOSE UP   !! FOR MORE FUN FOLLOW UP MY TIP MENU IN THE CHAT . #fit #bigtits #tanlines  [0 tokens remaining]"
-    },
-    {
-      "avg_users": 3406,
+      "avg_users": 3372,
       "subject": "gooners unite!  ♡ cummmmmm  @ goal | spin the wheel - 99 Tks | snap - 444 tks | join saint or sinners club | read my bio"
     },
     {
-      "avg_users": 3355,
+      "avg_users": 3321,
       "subject": "✨ Good vibes, dirty minds 😈  Goal: tease time 999tk ✧ #brunette #anal #cumshow #squirt #bigboobs"
     },
     {
-      "avg_users": 3312,
+      "avg_users": 3279,
       "subject": "Crazybabyyy's room"
     },
     {
-      "avg_users": 3222,
+      "avg_users": 3190,
       "subject": "dildo play  [1628 tokens left] Hey, I’m Nastya! Look at my tip menu and let’s have fun! #18 #feet #teen #lush #young"
     },
     {
-      "avg_users": 3220,
-      "subject": "your sexy latina💦tip 98-100-222-301-555-1001 big squirt 2000tks #18 #latina #young #squirt #bigboobs"
-    },
-    {
-      "avg_users": 3210,
+      "avg_users": 3177,
       "subject": "🖤💦Make me squirt💦🖤  FavTip 111,222,333,501,1001,2001🤍 - Goal Reached! #lush #squirt #bigboobs"
     },
     {
-      "avg_users": 3171,
+      "avg_users": 3139,
       "subject": "Goal:  Tits out! They want to play !😍   /  I'm Alina and I'm #18, very #skinny and #shy with #bigboobs and #bigass [511 "
     },
     {
-      "avg_users": 3096,
+      "avg_users": 3064,
       "subject": "Hi, I'm Chloe♡  - All Goals reached! Thanks to all tippers! #bigboobs #erotic #sensual #fit"
     },
     {
-      "avg_users": 3067,
+      "avg_users": 3059,
+      "subject": "RUB KITTY CLOSE UP   !! FOR MORE FUN FOLLOW UP MY TIP MENU IN THE CHAT . #fit #bigtits #tanlines  [0 tokens remaining]"
+    },
+    {
+      "avg_users": 3036,
       "subject": "Multi Goal: squirt [ 1188 tks left ] | Im Kate, lets have fun! | #anal #squirt #lovense #bigboobs #bigclit |"
     },
     {
-      "avg_users": 3058,
+      "avg_users": 3027,
       "subject": "Hi ღ  𝒎𝒚 𝒇𝒂𝒗 𝒗𝒊𝒃𝒆𝒔 ・𝟷𝟷𝟷 ・𝟸𝟸𝟸 ・𝟹𝟹𝟹 ・𝟺𝟺𝟺  | #ferri #domi #lovense |"
     },
     {
-      "avg_users": 3051,
+      "avg_users": 3020,
       "subject": "Will SHOW ALL off , when I'll feel good enough #squirt #ohmibod #young #pantyhose #inwardly18"
     },
     {
-      "avg_users": 2935,
+      "avg_users": 2929,
+      "subject": "Goal Reached! #lovense"
+    },
+    {
+      "avg_users": 2905,
       "subject": "ONLY TODAY - First 250 people to tip 500tk get exlusive anal fingering video Gamergirl ! Welcome <3 Tip if you like it -"
     },
     {
-      "avg_users": 2929,
+      "avg_users": 2900,
       "subject": "Cathleenprecious's room #blowjob #tease #erotic #sensual #c2c"
     },
     {
-      "avg_users": 2892,
-      "subject": "GOAL: make massage my ass [63 tokens remaining] Hi everyone! Im Elena! <3 Happy to See You ♥ My fav vibrations 77|160|22"
-    },
-    {
-      "avg_users": 2887,
+      "avg_users": 2858,
       "subject": "Rhiannonssecret's room"
     },
     {
-      "avg_users": 2857,
+      "avg_users": 2811,
       "subject": "OFF THE PATH ss - All Goals reached! Thanks to all tippers! #petite #dance #erotic #natural #tease"
     },
     {
-      "avg_users": 2847,
-      "subject": "Sunday Vibes is here. Come Join!  #new #young #bigboobs #bigbutt #blonde"
-    },
-    {
-      "avg_users": 2802,
+      "avg_users": 2774,
       "subject": "Full experience show 🌊 Explore my wild side with games, toys & surprises 🔥 Join the fun now! #squirt #anal #asian #loven"
     },
     {
-      "avg_users": 2753,
+      "avg_users": 2742,
+      "subject": "💦🍆Moaning Monday🍆💦 | 🤍🩵 OF IN BIIOOO!!! 🩵🤍 #kinky #young #new #18 #blonde"
+    },
+    {
+      "avg_users": 2741,
+      "subject": "Sunday Vibes is here. Come Join!  #new #young #bigboobs #bigbutt #blonde"
+    },
+    {
+      "avg_users": 2725,
       "subject": "Cum baby.. Lets have some fun #aussie #young  #new #bigbooty"
     },
     {
-      "avg_users": 2706,
+      "avg_users": 2679,
       "subject": "Goal reached!  Thanks to all tippers! Your sweet doll is back! #brunette #natural #lovense #naughty #daddy"
     },
     {
-      "avg_users": 2688,
+      "avg_users": 2661,
       "subject": "TICKET SHOW SALES [200 tokens]: Ticket show B/G. Make out, bj and fuck pussy. Use /poll to vote where is cumshot"
     },
     {
-      "avg_users": 2576,
+      "avg_users": 2550,
       "subject": "Blowjob Queen room - Goal: Tilt my head up+deepthroating u for 15s/spit more [636 tokens left] #ahegao #cum #deepthroat "
     },
     {
-      "avg_users": 2492,
+      "avg_users": 2550,
+      "subject": "hiiii! bday stream will be 5 december ❤ //   Goal: 3. bye bye shorts » [ 662 tks left ] //   #new #skinny #bigboobs #tee"
+    },
+    {
+      "avg_users": 2467,
       "subject": "💦LAST SQUIRT MAKE THIS HOTEL DIRTY💦 [1694 tokens left] Shh we are in hotel! Can you make me squirt? #squirt #flexible #t"
     },
     {
-      "avg_users": 2464,
+      "avg_users": 2460,
+      "subject": "check my BIO ;) | Goal: milk show*-* » [ 1251 tks left ] | #bigboobs #teen #nonude"
+    },
+    {
+      "avg_users": 2447,
+      "subject": "your sexy latina💦tip 98-100-222-301-555-1001 big squirt 2000tks #18 #latina #young #squirt #bigboobs"
+    },
+    {
+      "avg_users": 2440,
       "subject": "CrazyTicket: hot naked cumshow with oil ...my fingers and domi  (TICKET PRICE 299 AND ONLY 199 FOR FAN CLUB) | TICKET PR"
-    },
-    {
-      "avg_users": 2464,
-      "subject": "❤️ Come for the ass, stay for the smile! ❤️ 💦 #squirt 🦋 #pussy 💪🏻 #fit 🍑 #ass 👄 #smile"
-    },
-    {
-      "avg_users": 2452,
-      "subject": "SIT ON YOUR FACE NAKED PUSSY [1435 tokens remaining] #lovense #new #cute #blond #18"
     }
   ],
   "economy": {
-    "goal_median": 666,
-    "goal_p25": 307,
-    "goal_p75": 1263,
-    "goal_samples": 2667,
+    "goal_median": 672,
+    "goal_p25": 317,
+    "goal_p75": 1298,
+    "goal_samples": 2712,
     "top_patterns": [
       {
         "value": 222,
-        "count": 101
+        "count": 100
       },
       {
         "value": 111,
-        "count": 89
+        "count": 90
       },
       {
         "value": 333,
-        "count": 67
+        "count": 66
       },
       {
         "value": 100,
@@ -512,18 +512,18 @@
       },
       {
         "value": 33,
-        "count": 36
-      },
-      {
-        "value": 38,
-        "count": 34
-      },
-      {
-        "value": 99,
-        "count": 33
+        "count": 38
       },
       {
         "value": 25,
+        "count": 36
+      },
+      {
+        "value": 99,
+        "count": 35
+      },
+      {
+        "value": 38,
         "count": 33
       },
       {
@@ -535,51 +535,47 @@
         "count": 29
       },
       {
-        "value": 88,
-        "count": 27
-      },
-      {
         "value": 44,
-        "count": 27
-      },
-      {
-        "value": 11,
-        "count": 25
+        "count": 29
       },
       {
         "value": 69,
-        "count": 25
+        "count": 27
+      },
+      {
+        "value": 88,
+        "count": 26
+      },
+      {
+        "value": 101,
+        "count": 24
+      },
+      {
+        "value": 11,
+        "count": 24
       },
       {
         "value": 66,
         "count": 23
       },
       {
-        "value": 101,
+        "value": 555,
         "count": 23
       },
       {
-        "value": 60,
+        "value": 300,
         "count": 23
       },
       {
         "value": 15,
-        "count": 23
-      },
-      {
-        "value": 555,
         "count": 22
       },
       {
-        "value": 300,
-        "count": 22
+        "value": 60,
+        "count": 21
       },
       {
         "value": 444,
-        "count": 18
-      },
-      {
-        "value": 155,
         "count": 18
       },
       {
@@ -587,31 +583,27 @@
         "count": 18
       },
       {
+        "value": 22,
+        "count": 18
+      },
+      {
         "value": 40,
         "count": 17
       },
       {
-        "value": 22,
-        "count": 17
-      },
-      {
         "value": 199,
-        "count": 16
+        "count": 17
       },
       {
         "value": 120,
         "count": 16
       },
       {
-        "value": 500,
-        "count": 14
-      },
-      {
         "value": 1000,
-        "count": 14
+        "count": 15
       },
       {
-        "value": 78,
+        "value": 500,
         "count": 14
       },
       {
@@ -619,47 +611,39 @@
         "count": 13
       },
       {
-        "value": 10,
+        "value": 20,
         "count": 13
       },
       {
-        "value": 150,
+        "value": 78,
+        "count": 13
+      },
+      {
+        "value": 155,
         "count": 13
       },
       {
         "value": 70,
+        "count": 13
+      },
+      {
+        "value": 34,
         "count": 12
       },
       {
-        "value": 20,
-        "count": 11
-      },
-      {
-        "value": 74,
-        "count": 11
-      },
-      {
-        "value": 42,
-        "count": 11
-      },
-      {
-        "value": 47,
-        "count": 11
-      },
-      {
-        "value": 39,
-        "count": 11
-      },
-      {
-        "value": 27,
-        "count": 11
-      },
-      {
-        "value": 54,
-        "count": 11
+        "value": 150,
+        "count": 12
       },
       {
         "value": 65,
+        "count": 12
+      },
+      {
+        "value": 45,
+        "count": 11
+      },
+      {
+        "value": 123,
         "count": 11
       },
       {
@@ -667,15 +651,11 @@
         "count": 11
       },
       {
+        "value": 21,
+        "count": 11
+      },
+      {
         "value": 1111,
-        "count": 10
-      },
-      {
-        "value": 169,
-        "count": 10
-      },
-      {
-        "value": 17,
         "count": 10
       },
       {
@@ -683,7 +663,7 @@
         "count": 10
       },
       {
-        "value": 72,
+        "value": 74,
         "count": 10
       },
       {
@@ -691,7 +671,7 @@
         "count": 10
       },
       {
-        "value": 45,
+        "value": 42,
         "count": 10
       },
       {
@@ -699,12 +679,40 @@
         "count": 10
       },
       {
-        "value": 107,
+        "value": 10,
         "count": 10
       },
       {
-        "value": 123,
+        "value": 90,
         "count": 10
+      },
+      {
+        "value": 54,
+        "count": 10
+      },
+      {
+        "value": 51,
+        "count": 10
+      },
+      {
+        "value": 30,
+        "count": 10
+      },
+      {
+        "value": 299,
+        "count": 10
+      },
+      {
+        "value": 112,
+        "count": 9
+      },
+      {
+        "value": 169,
+        "count": 9
+      },
+      {
+        "value": 17,
+        "count": 9
       },
       {
         "value": 179,
@@ -715,11 +723,7 @@
         "count": 9
       },
       {
-        "value": 52,
-        "count": 9
-      },
-      {
-        "value": 36,
+        "value": 107,
         "count": 9
       },
       {
@@ -727,43 +731,27 @@
         "count": 9
       },
       {
-        "value": 118,
+        "value": 75,
         "count": 9
       },
       {
-        "value": 16,
+        "value": 27,
         "count": 9
       },
       {
-        "value": 35,
+        "value": 36,
         "count": 9
       },
       {
-        "value": 34,
+        "value": 47,
         "count": 9
-      },
-      {
-        "value": 51,
-        "count": 9
-      },
-      {
-        "value": 30,
-        "count": 9
-      },
-      {
-        "value": 299,
-        "count": 9
-      },
-      {
-        "value": 63,
-        "count": 8
-      },
-      {
-        "value": 112,
-        "count": 8
       },
       {
         "value": 777,
+        "count": 8
+      },
+      {
+        "value": 888,
         "count": 8
       },
       {
@@ -775,15 +763,15 @@
         "count": 8
       },
       {
+        "value": 52,
+        "count": 8
+      },
+      {
         "value": 250,
         "count": 8
       },
       {
-        "value": 133,
-        "count": 8
-      },
-      {
-        "value": 28,
+        "value": 72,
         "count": 8
       },
       {
@@ -795,15 +783,7 @@
         "count": 8
       },
       {
-        "value": 140,
-        "count": 8
-      },
-      {
-        "value": 90,
-        "count": 8
-      },
-      {
-        "value": 75,
+        "value": 118,
         "count": 8
       },
       {
@@ -811,43 +791,27 @@
         "count": 8
       },
       {
-        "value": 21,
+        "value": 39,
         "count": 8
       },
       {
-        "value": 94,
+        "value": 14,
         "count": 8
+      },
+      {
+        "value": 63,
+        "count": 7
+      },
+      {
+        "value": 350,
+        "count": 7
+      },
+      {
+        "value": 32,
+        "count": 7
       },
       {
         "value": 666,
-        "count": 7
-      },
-      {
-        "value": 888,
-        "count": 7
-      },
-      {
-        "value": 96,
-        "count": 7
-      },
-      {
-        "value": 115,
-        "count": 7
-      },
-      {
-        "value": 209,
-        "count": 7
-      },
-      {
-        "value": 41,
-        "count": 7
-      },
-      {
-        "value": 198,
-        "count": 7
-      },
-      {
-        "value": 13,
         "count": 7
       },
       {
@@ -855,11 +819,71 @@
         "count": 7
       },
       {
-        "value": 350,
+        "value": 84,
+        "count": 7
+      },
+      {
+        "value": 115,
+        "count": 7
+      },
+      {
+        "value": 122,
+        "count": 7
+      },
+      {
+        "value": 13,
+        "count": 7
+      },
+      {
+        "value": 154,
+        "count": 7
+      },
+      {
+        "value": 119,
+        "count": 7
+      },
+      {
+        "value": 133,
+        "count": 7
+      },
+      {
+        "value": 28,
+        "count": 7
+      },
+      {
+        "value": 41,
+        "count": 7
+      },
+      {
+        "value": 89,
+        "count": 7
+      },
+      {
+        "value": 35,
+        "count": 7
+      },
+      {
+        "value": 49,
+        "count": 7
+      },
+      {
+        "value": 230,
+        "count": 7
+      },
+      {
+        "value": 103,
+        "count": 7
+      },
+      {
+        "value": 94,
+        "count": 7
+      },
+      {
+        "value": 92,
         "count": 6
       },
       {
-        "value": 32,
+        "value": 127,
         "count": 6
       },
       {
@@ -867,27 +891,27 @@
         "count": 6
       },
       {
-        "value": 301,
-        "count": 6
-      },
-      {
-        "value": 192,
-        "count": 6
-      },
-      {
-        "value": 19,
-        "count": 6
-      },
-      {
         "value": 187,
         "count": 6
       },
       {
-        "value": 149,
+        "value": 195,
         "count": 6
       },
       {
-        "value": 153,
+        "value": 177,
+        "count": 6
+      },
+      {
+        "value": 208,
+        "count": 6
+      },
+      {
+        "value": 96,
+        "count": 6
+      },
+      {
+        "value": 209,
         "count": 6
       },
       {
@@ -899,23 +923,7 @@
         "count": 6
       },
       {
-        "value": 353,
-        "count": 6
-      },
-      {
-        "value": 86,
-        "count": 6
-      },
-      {
-        "value": 147,
-        "count": 6
-      },
-      {
-        "value": 122,
-        "count": 6
-      },
-      {
-        "value": 273,
+        "value": 130,
         "count": 6
       },
       {
@@ -923,15 +931,43 @@
         "count": 6
       },
       {
-        "value": 207,
+        "value": 225,
         "count": 6
       },
       {
-        "value": 154,
+        "value": 61,
         "count": 6
       },
       {
-        "value": 114,
+        "value": 273,
+        "count": 6
+      },
+      {
+        "value": 16,
+        "count": 6
+      },
+      {
+        "value": 87,
+        "count": 6
+      },
+      {
+        "value": 198,
+        "count": 6
+      },
+      {
+        "value": 178,
+        "count": 6
+      },
+      {
+        "value": 140,
+        "count": 6
+      },
+      {
+        "value": 104,
+        "count": 6
+      },
+      {
+        "value": 12,
         "count": 6
       },
       {
@@ -947,15 +983,19 @@
         "count": 6
       },
       {
-        "value": 165,
+        "value": 24,
         "count": 6
       },
       {
-        "value": 14,
+        "value": 95,
         "count": 6
       },
       {
-        "value": 49,
+        "value": 207,
+        "count": 6
+      },
+      {
+        "value": 301,
         "count": 6
       },
       {
@@ -963,15 +1003,11 @@
         "count": 6
       },
       {
-        "value": 230,
+        "value": 59,
         "count": 6
       },
       {
-        "value": 12,
-        "count": 6
-      },
-      {
-        "value": 56,
+        "value": 68,
         "count": 6
       },
       {
@@ -979,11 +1015,11 @@
         "count": 5
       },
       {
-        "value": 92,
+        "value": 109,
         "count": 5
       },
       {
-        "value": 127,
+        "value": 180,
         "count": 5
       },
       {
@@ -995,6 +1031,10 @@
         "count": 5
       },
       {
+        "value": 192,
+        "count": 5
+      },
+      {
         "value": 173,
         "count": 5
       },
@@ -1003,31 +1043,15 @@
         "count": 5
       },
       {
-        "value": 203,
+        "value": 19,
         "count": 5
       },
       {
-        "value": 84,
+        "value": 132,
         "count": 5
       },
       {
-        "value": 195,
-        "count": 5
-      },
-      {
-        "value": 116,
-        "count": 5
-      },
-      {
-        "value": 196,
-        "count": 5
-      },
-      {
-        "value": 177,
-        "count": 5
-      },
-      {
-        "value": 141,
+        "value": 233,
         "count": 5
       },
       {
@@ -1043,23 +1067,15 @@
         "count": 5
       },
       {
-        "value": 73,
+        "value": 170,
         "count": 5
       },
       {
-        "value": 132,
+        "value": 147,
         "count": 5
       },
       {
-        "value": 225,
-        "count": 5
-      },
-      {
-        "value": 243,
-        "count": 5
-      },
-      {
-        "value": 136,
+        "value": 105,
         "count": 5
       },
       {
@@ -1071,11 +1087,7 @@
         "count": 5
       },
       {
-        "value": 162,
-        "count": 5
-      },
-      {
-        "value": 355,
+        "value": 338,
         "count": 5
       },
       {
@@ -1087,15 +1099,15 @@
         "count": 5
       },
       {
-        "value": 87,
+        "value": 203,
         "count": 5
       },
       {
-        "value": 178,
+        "value": 114,
         "count": 5
       },
       {
-        "value": 119,
+        "value": 307,
         "count": 5
       },
       {
@@ -1103,11 +1115,11 @@
         "count": 5
       },
       {
-        "value": 267,
+        "value": 219,
         "count": 5
       },
       {
-        "value": 104,
+        "value": 267,
         "count": 5
       },
       {
@@ -1115,11 +1127,7 @@
         "count": 5
       },
       {
-        "value": 95,
-        "count": 5
-      },
-      {
-        "value": 24,
+        "value": 355,
         "count": 5
       },
       {
@@ -1127,15 +1135,15 @@
         "count": 5
       },
       {
-        "value": 400,
+        "value": 135,
         "count": 5
       },
       {
-        "value": 103,
+        "value": 153,
         "count": 5
       },
       {
-        "value": 102,
+        "value": 304,
         "count": 5
       },
       {
@@ -1143,23 +1151,27 @@
         "count": 5
       },
       {
-        "value": 59,
+        "value": 102,
         "count": 5
       },
       {
-        "value": 68,
+        "value": 76,
         "count": 5
       },
       {
-        "value": 109,
+        "value": 400,
+        "count": 5
+      },
+      {
+        "value": 62,
         "count": 4
       },
       {
-        "value": 307,
+        "value": 370,
         "count": 4
       },
       {
-        "value": 131,
+        "value": 116,
         "count": 4
       },
       {
@@ -1167,7 +1179,7 @@
         "count": 4
       },
       {
-        "value": 314,
+        "value": 141,
         "count": 4
       },
       {
@@ -1175,7 +1187,7 @@
         "count": 4
       },
       {
-        "value": 377,
+        "value": 295,
         "count": 4
       },
       {
@@ -1183,11 +1195,7 @@
         "count": 4
       },
       {
-        "value": 81,
-        "count": 4
-      },
-      {
-        "value": 170,
+        "value": 124,
         "count": 4
       },
       {
@@ -1195,11 +1203,7 @@
         "count": 4
       },
       {
-        "value": 208,
-        "count": 4
-      },
-      {
-        "value": 61,
+        "value": 136,
         "count": 4
       },
       {
@@ -1207,23 +1211,19 @@
         "count": 4
       },
       {
-        "value": 305,
+        "value": 332,
         "count": 4
       },
       {
-        "value": 272,
+        "value": 162,
         "count": 4
       },
       {
-        "value": 158,
+        "value": 81,
         "count": 4
       },
       {
-        "value": 219,
-        "count": 4
-      },
-      {
-        "value": 233,
+        "value": 86,
         "count": 4
       },
       {
@@ -1231,7 +1231,15 @@
         "count": 4
       },
       {
+        "value": 346,
+        "count": 4
+      },
+      {
         "value": 254,
+        "count": 4
+      },
+      {
+        "value": 165,
         "count": 4
       },
       {
@@ -1239,11 +1247,19 @@
         "count": 4
       },
       {
-        "value": 197,
+        "value": 362,
         "count": 4
       },
       {
-        "value": 139,
+        "value": 313,
+        "count": 4
+      },
+      {
+        "value": 194,
+        "count": 4
+      },
+      {
+        "value": 263,
         "count": 4
       },
       {
@@ -1251,7 +1267,7 @@
         "count": 4
       },
       {
-        "value": 57,
+        "value": 197,
         "count": 4
       },
       {
@@ -1267,35 +1283,15 @@
         "count": 4
       },
       {
-        "value": 135,
+        "value": 56,
         "count": 4
       },
       {
-        "value": 298,
-        "count": 4
-      },
-      {
-        "value": 304,
-        "count": 4
-      },
-      {
-        "value": 117,
-        "count": 4
-      },
-      {
-        "value": 76,
-        "count": 4
-      },
-      {
-        "value": 89,
+        "value": 224,
         "count": 4
       },
       {
         "value": 287,
-        "count": 4
-      },
-      {
-        "value": 338,
         "count": 4
       },
       {
@@ -1315,23 +1311,31 @@
         "count": 3
       },
       {
+        "value": 131,
+        "count": 3
+      },
+      {
         "value": 164,
         "count": 3
       },
       {
-        "value": 323,
+        "value": 361,
         "count": 3
       },
       {
-        "value": 370,
+        "value": 134,
         "count": 3
       },
       {
-        "value": 295,
+        "value": 196,
         "count": 3
       },
       {
-        "value": 244,
+        "value": 149,
+        "count": 3
+      },
+      {
+        "value": 242,
         "count": 3
       },
       {
@@ -1343,35 +1347,23 @@
         "count": 3
       },
       {
-        "value": 331,
-        "count": 3
-      },
-      {
-        "value": 212,
-        "count": 3
-      },
-      {
         "value": 309,
         "count": 3
       },
       {
-        "value": 269,
+        "value": 331,
         "count": 3
       },
       {
-        "value": 278,
+        "value": 188,
         "count": 3
       },
       {
-        "value": 124,
+        "value": 243,
         "count": 3
       },
       {
         "value": 214,
-        "count": 3
-      },
-      {
-        "value": 332,
         "count": 3
       },
       {
@@ -1387,6 +1379,14 @@
         "count": 3
       },
       {
+        "value": 211,
+        "count": 3
+      },
+      {
+        "value": 73,
+        "count": 3
+      },
+      {
         "value": 359,
         "count": 3
       },
@@ -1399,7 +1399,7 @@
         "count": 3
       },
       {
-        "value": 182,
+        "value": 228,
         "count": 3
       },
       {
@@ -1411,67 +1411,23 @@
         "count": 3
       },
       {
-        "value": 263,
+        "value": 167,
         "count": 3
       },
       {
-        "value": 343,
+        "value": 286,
         "count": 3
       },
       {
-        "value": 346,
+        "value": 244,
         "count": 3
       },
       {
-        "value": 130,
-        "count": 3
-      },
-      {
-        "value": 313,
-        "count": 3
-      },
-      {
-        "value": 194,
-        "count": 3
-      },
-      {
-        "value": 188,
-        "count": 3
-      },
-      {
-        "value": 371,
-        "count": 3
-      },
-      {
-        "value": 398,
+        "value": 213,
         "count": 3
       },
       {
         "value": 249,
-        "count": 3
-      },
-      {
-        "value": 62,
-        "count": 3
-      },
-      {
-        "value": 202,
-        "count": 3
-      },
-      {
-        "value": 366,
-        "count": 3
-      },
-      {
-        "value": 362,
-        "count": 3
-      },
-      {
-        "value": 105,
-        "count": 3
-      },
-      {
-        "value": 190,
         "count": 3
       },
       {
@@ -1483,10 +1439,6 @@
         "count": 3
       },
       {
-        "value": 180,
-        "count": 3
-      },
-      {
         "value": 193,
         "count": 3
       },
@@ -1495,23 +1447,15 @@
         "count": 3
       },
       {
+        "value": 298,
+        "count": 3
+      },
+      {
         "value": 106,
         "count": 3
       },
       {
-        "value": 318,
-        "count": 3
-      },
-      {
-        "value": 224,
-        "count": 3
-      },
-      {
-        "value": 2222,
-        "count": 3
-      },
-      {
-        "value": 128,
+        "value": 348,
         "count": 3
       },
       {
@@ -1523,7 +1467,19 @@
         "count": 3
       },
       {
-        "value": 46,
+        "value": 305,
+        "count": 3
+      },
+      {
+        "value": 2222,
+        "count": 3
+      },
+      {
+        "value": 190,
+        "count": 3
+      },
+      {
+        "value": 117,
         "count": 3
       },
       {
@@ -1535,19 +1491,15 @@
         "count": 3
       },
       {
-        "value": 145,
-        "count": 3
-      },
-      {
         "value": 82,
         "count": 3
       },
       {
-        "value": 240,
+        "value": 271,
         "count": 3
       },
       {
-        "value": 345,
+        "value": 145,
         "count": 3
       },
       {
@@ -1571,15 +1523,7 @@
         "count": 2
       },
       {
-        "value": 374,
-        "count": 2
-      },
-      {
         "value": 999,
-        "count": 2
-      },
-      {
-        "value": 341,
         "count": 2
       },
       {
@@ -1595,6 +1539,10 @@
         "count": 2
       },
       {
+        "value": 323,
+        "count": 2
+      },
+      {
         "value": 137,
         "count": 2
       },
@@ -1603,11 +1551,7 @@
         "count": 2
       },
       {
-        "value": 361,
-        "count": 2
-      },
-      {
-        "value": 174,
+        "value": 316,
         "count": 2
       },
       {
@@ -1619,7 +1563,7 @@
         "count": 2
       },
       {
-        "value": 363,
+        "value": 159,
         "count": 2
       },
       {
@@ -1627,15 +1571,27 @@
         "count": 2
       },
       {
+        "value": 314,
+        "count": 2
+      },
+      {
+        "value": 363,
+        "count": 2
+      },
+      {
         "value": 277,
         "count": 2
       },
       {
-        "value": 83,
+        "value": 212,
         "count": 2
       },
       {
-        "value": 310,
+        "value": 278,
+        "count": 2
+      },
+      {
+        "value": 353,
         "count": 2
       },
       {
@@ -1647,15 +1603,11 @@
         "count": 2
       },
       {
-        "value": 281,
-        "count": 2
-      },
-      {
-        "value": 211,
-        "count": 2
-      },
-      {
         "value": 206,
+        "count": 2
+      },
+      {
+        "value": 272,
         "count": 2
       },
       {
@@ -1667,11 +1619,7 @@
         "count": 2
       },
       {
-        "value": 228,
-        "count": 2
-      },
-      {
-        "value": 394,
+        "value": 182,
         "count": 2
       },
       {
@@ -1679,19 +1627,15 @@
         "count": 2
       },
       {
+        "value": 343,
+        "count": 2
+      },
+      {
         "value": 505,
         "count": 2
       },
       {
-        "value": 379,
-        "count": 2
-      },
-      {
-        "value": 390,
-        "count": 2
-      },
-      {
-        "value": 306,
+        "value": 290,
         "count": 2
       },
       {
@@ -1699,11 +1643,27 @@
         "count": 2
       },
       {
+        "value": 8888,
+        "count": 2
+      },
+      {
         "value": 289,
         "count": 2
       },
       {
-        "value": 286,
+        "value": 129,
+        "count": 2
+      },
+      {
+        "value": 329,
+        "count": 2
+      },
+      {
+        "value": 57,
+        "count": 2
+      },
+      {
+        "value": 175,
         "count": 2
       },
       {
@@ -1711,11 +1671,27 @@
         "count": 2
       },
       {
-        "value": 8888,
+        "value": 269,
         "count": 2
       },
       {
-        "value": 175,
+        "value": 158,
+        "count": 2
+      },
+      {
+        "value": 371,
+        "count": 2
+      },
+      {
+        "value": 202,
+        "count": 2
+      },
+      {
+        "value": 340,
+        "count": 2
+      },
+      {
+        "value": 390,
         "count": 2
       },
       {
@@ -1727,19 +1703,7 @@
         "count": 2
       },
       {
-        "value": 134,
-        "count": 2
-      },
-      {
-        "value": 213,
-        "count": 2
-      },
-      {
-        "value": 290,
-        "count": 2
-      },
-      {
-        "value": 256,
+        "value": 324,
         "count": 2
       },
       {
@@ -1747,7 +1711,11 @@
         "count": 2
       },
       {
-        "value": 348,
+        "value": 318,
+        "count": 2
+      },
+      {
+        "value": 128,
         "count": 2
       },
       {
@@ -1755,7 +1723,15 @@
         "count": 2
       },
       {
+        "value": 146,
+        "count": 2
+      },
+      {
         "value": 320,
+        "count": 2
+      },
+      {
+        "value": 46,
         "count": 2
       },
       {
@@ -1763,11 +1739,15 @@
         "count": 2
       },
       {
-        "value": 171,
+        "value": 83,
         "count": 2
       },
       {
-        "value": 283,
+        "value": 366,
+        "count": 2
+      },
+      {
+        "value": 354,
         "count": 2
       },
       {
@@ -1775,7 +1755,11 @@
         "count": 2
       },
       {
-        "value": 321,
+        "value": 398,
+        "count": 2
+      },
+      {
+        "value": 322,
         "count": 2
       },
       {
@@ -1783,15 +1767,19 @@
         "count": 2
       },
       {
-        "value": 375,
+        "value": 321,
         "count": 2
       },
       {
-        "value": 324,
+        "value": 386,
         "count": 2
       },
       {
-        "value": 142,
+        "value": 240,
+        "count": 2
+      },
+      {
+        "value": 345,
         "count": 2
       },
       {
@@ -1799,7 +1787,11 @@
         "count": 2
       },
       {
-        "value": 271,
+        "value": 375,
+        "count": 2
+      },
+      {
+        "value": 142,
         "count": 2
       },
       {
@@ -1815,7 +1807,15 @@
         "count": 1
       },
       {
+        "value": 374,
+        "count": 1
+      },
+      {
         "value": 395,
+        "count": 1
+      },
+      {
+        "value": 341,
         "count": 1
       },
       {
@@ -1823,11 +1823,7 @@
         "count": 1
       },
       {
-        "value": 316,
-        "count": 1
-      },
-      {
-        "value": 344,
+        "value": 205,
         "count": 1
       },
       {
@@ -1835,11 +1831,11 @@
         "count": 1
       },
       {
-        "value": 337,
+        "value": 365,
         "count": 1
       },
       {
-        "value": 365,
+        "value": 310,
         "count": 1
       },
       {
@@ -1859,7 +1855,7 @@
         "count": 1
       },
       {
-        "value": 167,
+        "value": 394,
         "count": 1
       },
       {
@@ -1867,7 +1863,11 @@
         "count": 1
       },
       {
-        "value": 270,
+        "value": 379,
+        "count": 1
+      },
+      {
+        "value": 306,
         "count": 1
       },
       {
@@ -1887,6 +1887,10 @@
         "count": 1
       },
       {
+        "value": 139,
+        "count": 1
+      },
+      {
         "value": 261,
         "count": 1
       },
@@ -1895,19 +1899,7 @@
         "count": 1
       },
       {
-        "value": 216,
-        "count": 1
-      },
-      {
-        "value": 340,
-        "count": 1
-      },
-      {
-        "value": 326,
-        "count": 1
-      },
-      {
-        "value": 242,
+        "value": 266,
         "count": 1
       },
       {
@@ -1919,6 +1911,10 @@
         "count": 1
       },
       {
+        "value": 239,
+        "count": 1
+      },
+      {
         "value": 3333,
         "count": 1
       },
@@ -1927,15 +1923,7 @@
         "count": 1
       },
       {
-        "value": 239,
-        "count": 1
-      },
-      {
-        "value": 146,
-        "count": 1
-      },
-      {
-        "value": 255,
+        "value": 171,
         "count": 1
       },
       {
@@ -1944,6 +1932,10 @@
       },
       {
         "value": 556,
+        "count": 1
+      },
+      {
+        "value": 312,
         "count": 1
       },
       {
@@ -1971,15 +1963,15 @@
         "count": 1
       },
       {
-        "value": 218,
+        "value": 377,
         "count": 1
       },
       {
-        "value": 322,
+        "value": 326,
         "count": 1
       },
       {
-        "value": 329,
+        "value": 238,
         "count": 1
       },
       {
@@ -2011,19 +2003,19 @@
         "count": 1
       },
       {
-        "value": 354,
+        "value": 275,
         "count": 1
       },
       {
-        "value": 312,
+        "value": 218,
+        "count": 1
+      },
+      {
+        "value": 283,
         "count": 1
       },
       {
         "value": 264,
-        "count": 1
-      },
-      {
-        "value": 385,
         "count": 1
       },
       {
@@ -2035,11 +2027,23 @@
         "count": 1
       },
       {
-        "value": 129,
+        "value": 163,
         "count": 1
       },
       {
-        "value": 205,
+        "value": 337,
+        "count": 1
+      },
+      {
+        "value": 256,
+        "count": 1
+      },
+      {
+        "value": 174,
+        "count": 1
+      },
+      {
+        "value": 255,
         "count": 1
       },
       {
@@ -2047,33 +2051,41 @@
         "count": 1
       },
       {
-        "value": 275,
+        "value": 232,
+        "count": 1
+      },
+      {
+        "value": 281,
+        "count": 1
+      },
+      {
+        "value": 397,
+        "count": 1
+      },
+      {
+        "value": 220,
         "count": 1
       },
       {
         "value": 358,
         "count": 1
-      },
-      {
-        "value": 163,
-        "count": 1
       }
     ],
     "top_goal_prices": [
       {
+        "value": 500,
+        "count": 29,
+        "example": "Ticket Show: CUM TOGETHER  (500 tokens)"
+      },
+      {
         "value": 1111,
-        "count": 30,
+        "count": 28,
         "example": "Panty tease [1111 tokens left] #18 #latina #teen #squirt #bigass"
       },
       {
-        "value": 999,
-        "count": 24,
-        "example": "✨ Good vibes, dirty minds 😈  Goal: tease time 999tk ✧ #brunette #anal #cumshow #squirt #bigboobs"
-      },
-      {
-        "value": 500,
+        "value": 777,
         "count": 23,
-        "example": "Ticket Show: CUM TOGETHER  (500 tokens)"
+        "example": "show in the shower #18 #bigboobs #teen #bigass #asian [777 tokens remaining]"
       },
       {
         "value": 1000,
@@ -2081,46 +2093,46 @@
         "example": "Goal: topless 1 min [1000 tokens left] #lovense #bigboobs #natural #young #new"
       },
       {
-        "value": 777,
-        "count": 20,
-        "example": "show in the shower #18 #bigboobs #teen #bigass #asian [777 tokens remaining]"
-      },
-      {
-        "value": 222,
-        "count": 18,
-        "example": "GOAL: Turn on Ultrahigh vibes for 100 sec⚡ [222 tokens remaining] Your Soni here!💜 #asian #squirt #lovense #18 #bigboobs"
-      },
-      {
-        "value": 666,
-        "count": 17,
-        "example": "Current Goal: Doggy fingering + domi at 666 tokens -- Next Goal: SQUIRT WAVE -- Sex Show at Final Goal #skinny #bigpussy"
+        "value": 999,
+        "count": 19,
+        "example": "✨ Good vibes, dirty minds 😈  Goal: tease time 999tk ✧ #brunette #anal #cumshow #squirt #bigboobs"
       },
       {
         "value": 555,
-        "count": 13,
+        "count": 16,
         "example": "Welcome to Wonderland - Goal: go to rest [555 tokens left] #cosplay #ahegao #natural #cum  #18"
       },
       {
-        "value": 2222,
-        "count": 13,
-        "example": "bring me crazy ^^ - Multi Goal: SQUIRT TIME [2222tk each Goal] #asian #18 #bigboobs #squirt #teen"
+        "value": 666,
+        "count": 16,
+        "example": "Current Goal: Doggy fingering + domi at 666 tokens -- Next Goal: SQUIRT WAVE -- Sex Show at Final Goal #skinny #bigpussy"
+      },
+      {
+        "value": 222,
+        "count": 15,
+        "example": "GOAL: Turn on Ultrahigh vibes for 100 sec⚡ [222 tokens remaining] Your Soni here!💜 #asian #squirt #lovense #18 #bigboobs"
       },
       {
         "value": 199,
         "count": 12,
         "example": "GOAL: untie another strip) it's become hotter <3 [199 tokens remaining] ❤Pvt is open❤ #teen #18 #new #shy #cute"
+      },
+      {
+        "value": 111,
+        "count": 12,
+        "example": "👹Goal --WILL YOU PUT YOUR FINGER IN MY PUSSY?👹  #18 #asian #lovense #teen #new [111 tokens remaining]"
       }
     ],
-    "multi_goal_share": 0.057,
+    "multi_goal_share": 0.058,
     "with_goal_share": 0.531,
-    "with_price_share": 0.618
+    "with_price_share": 0.617
   },
   "recommendation": {
     "tags": [
       "bisexual",
       "bigbutt",
-      "arab",
       "student",
+      "arab",
       "curly",
       "tiny",
       "english",
