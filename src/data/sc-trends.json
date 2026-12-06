@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T12:01:14Z",
+  "generated_at": "2026-12-06T13:01:16Z",
   "tag": "girls",
   "hours_covered": 24.0,
   "snapshots": 100,
-  "rooms_seen": 2323,
+  "rooms_seen": 2320,
   "preliminary": false,
   "live": {
-    "generated_at": "2026-12-06T12:01:13Z",
-    "rooms_online": 245
+    "generated_at": "2026-12-06T13:01:14Z",
+    "rooms_online": 226
   },
   "best_hours_utc": [
     {
@@ -60,11 +60,11 @@
     },
     {
       "hour": 12,
-      "score": 115
+      "score": 119
     },
     {
       "hour": 13,
-      "score": 125
+      "score": 123
     },
     {
       "hour": 14,
@@ -111,117 +111,113 @@
     "girls": [
       {
         "tag": "girls",
-        "models_online": 245
+        "models_online": 226
       },
       {
         "tag": "girls/hd",
-        "models_online": 232
+        "models_online": 216
       },
       {
         "tag": "girls/cam2cam",
-        "models_online": 231
-      },
-      {
-        "tag": "girls/masturbation",
-        "models_online": 209
+        "models_online": 211
       },
       {
         "tag": "girls/handy",
-        "models_online": 208
+        "models_online": 191
+      },
+      {
+        "tag": "girls/masturbation",
+        "models_online": 190
       },
       {
         "tag": "girls/masturbation-hd",
-        "models_online": 204
+        "models_online": 186
       },
       {
         "tag": "girls/cam2cam-masturbation",
-        "models_online": 201
-      },
-      {
-        "tag": "girls/doggy-style",
-        "models_online": 187
+        "models_online": 182
       },
       {
         "tag": "girls/fingering",
-        "models_online": 187
+        "models_online": 177
       },
       {
         "tag": "girls/interactive-toys",
-        "models_online": 186
-      },
-      {
-        "tag": "girls/lovense",
-        "models_online": 186
-      },
-      {
-        "tag": "girls/recordable-publics",
-        "models_online": 184
-      },
-      {
-        "tag": "girls/fingering-hd",
-        "models_online": 180
-      },
-      {
-        "tag": "girls/dirty-talk",
-        "models_online": 179
-      },
-      {
-        "tag": "girls/dirty-talk-sexting",
-        "models_online": 179
-      },
-      {
-        "tag": "girls/sexting",
-        "models_online": 179
-      },
-      {
-        "tag": "girls/recordable-privates",
         "models_online": 174
       },
       {
-        "tag": "girls/topless",
-        "models_online": 173
+        "tag": "girls/lovense",
+        "models_online": 174
+      },
+      {
+        "tag": "girls/fingering-hd",
+        "models_online": 172
+      },
+      {
+        "tag": "girls/dirty-talk",
+        "models_online": 169
+      },
+      {
+        "tag": "girls/dirty-talk-sexting",
+        "models_online": 169
+      },
+      {
+        "tag": "girls/sexting",
+        "models_online": 169
       },
       {
         "tag": "girls/fingering-masturbation",
-        "models_online": 171
+        "models_online": 162
       },
       {
         "tag": "girls/dildo-or-vibrator",
-        "models_online": 167
+        "models_online": 159
+      },
+      {
+        "tag": "girls/doggy-style",
+        "models_online": 159
+      },
+      {
+        "tag": "girls/blowjob",
+        "models_online": 156
+      },
+      {
+        "tag": "girls/sex-toys",
+        "models_online": 156
+      },
+      {
+        "tag": "girls/topless",
+        "models_online": 156
       }
     ],
     "couples": [
       {
         "tag": "couples",
-        "models_online": 325
+        "models_online": 330
       },
       {
         "tag": "couples/hd",
-        "models_online": 303
+        "models_online": 307
       },
       {
         "tag": "couples/cam2cam",
-        "models_online": 296
-      },
-      {
-        "tag": "couples/fingering",
-        "models_online": 258
+        "models_online": 297
       },
       {
         "tag": "couples/handy",
-        "models_online": 258
-      },
-      {
-        "tag": "couples/recordable-publics",
-        "models_online": 256
+        "models_online": 257
       },
       {
         "tag": "couples/masturbation",
-        "models_online": 255
+        "models_online": 254
+      },
+      {
+        "tag": "couples/fingering",
+        "models_online": 249
       },
       {
         "tag": "couples/doggy-style",
-        "models_online": 248
+        "models_online": 249
       },
       {
         "tag": "couples/blowjob",
@@ -229,47 +225,51 @@
       },
       {
         "tag": "couples/dildo-or-vibrator",
-        "models_online": 232
+        "models_online": 238
       },
       {
-        "tag": "couples/dirty-talk",
-        "models_online": 229
-      },
-      {
-        "tag": "couples/sexting",
-        "models_online": 229
+        "tag": "couples/recordable-publics",
+        "models_online": 237
       },
       {
         "tag": "couples/recordable-privates",
         "models_online": 227
       },
       {
+        "tag": "couples/dirty-talk",
+        "models_online": 220
+      },
+      {
+        "tag": "couples/sexting",
+        "models_online": 220
+      },
+      {
         "tag": "couples/spanking",
         "models_online": 219
       },
       {
-        "tag": "couples/interactive-toys",
-        "models_online": 209
-      },
-      {
         "tag": "couples/topless",
-        "models_online": 207
+        "models_online": 210
       },
       {
         "tag": "couples/sex-toys",
-        "models_online": 201
-      },
-      {
-        "tag": "couples/deepthroat",
-        "models_online": 194
-      },
-      {
-        "tag": "couples/foot-fetish",
-        "models_online": 193
+        "models_online": 209
       },
       {
         "tag": "couples/orgasm",
-        "models_online": 192
+        "models_online": 207
+      },
+      {
+        "tag": "couples/interactive-toys",
+        "models_online": 206
+      },
+      {
+        "tag": "couples/erotic-dance",
+        "models_online": 204
+      },
+      {
+        "tag": "couples/deepthroat",
+        "models_online": 203
       }
     ]
   }
