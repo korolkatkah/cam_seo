@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T22:11:17Z",
+  "generated_at": "2026-12-26T23:01:38Z",
   "tag": "girls",
-  "hours_covered": 23.9,
+  "hours_covered": 23.8,
   "snapshots": 101,
   "rooms_seen": 2272,
   "preliminary": false,
   "live": {
-    "generated_at": "2026-12-26T22:11:16Z",
-    "rooms_online": 255
+    "generated_at": "2026-12-26T23:01:37Z",
+    "rooms_online": 244
   },
   "best_hours_utc": [
     {
@@ -100,38 +100,46 @@
     },
     {
       "hour": 22,
-      "score": 139
+      "score": 127
     },
     {
       "hour": 23,
-      "score": 138
+      "score": 128
     }
   ],
   "top_tags_by_niche": {
     "girls": [
       {
         "tag": "girls",
-        "models_online": 255
-      },
-      {
-        "tag": "girls/cam2cam",
-        "models_online": 242
+        "models_online": 244
       },
       {
         "tag": "girls/hd",
-        "models_online": 242
+        "models_online": 236
       },
       {
-        "tag": "girls/handy",
-        "models_online": 216
-      },
-      {
-        "tag": "girls/fingering",
-        "models_online": 204
+        "tag": "girls/cam2cam",
+        "models_online": 229
       },
       {
         "tag": "girls/masturbation",
+        "models_online": 203
+      },
+      {
+        "tag": "girls/doggy-style",
+        "models_online": 202
+      },
+      {
+        "tag": "girls/fingering",
+        "models_online": 202
+      },
+      {
+        "tag": "girls/handy",
         "models_online": 201
+      },
+      {
+        "tag": "girls/masturbation-hd",
+        "models_online": 200
       },
       {
         "tag": "girls/interactive-toys",
@@ -143,100 +151,84 @@
       },
       {
         "tag": "girls/fingering-hd",
-        "models_online": 195
-      },
-      {
-        "tag": "girls/masturbation-hd",
-        "models_online": 193
-      },
-      {
-        "tag": "girls/dildo-or-vibrator",
-        "models_online": 192
-      },
-      {
-        "tag": "girls/doggy-style",
-        "models_online": 191
+        "models_online": 197
       },
       {
         "tag": "girls/cam2cam-masturbation",
         "models_online": 190
       },
       {
-        "tag": "girls/recordable-publics",
-        "models_online": 184
-      },
-      {
-        "tag": "girls/sex-toys",
-        "models_online": 182
-      },
-      {
         "tag": "girls/spanking",
-        "models_online": 181
+        "models_online": 188
       },
       {
-        "tag": "girls/blowjob",
-        "models_online": 179
+        "tag": "girls/dildo-or-vibrator",
+        "models_online": 185
+      },
+      {
+        "tag": "girls/recordable-publics",
+        "models_online": 183
+      },
+      {
+        "tag": "girls/striptease",
+        "models_online": 180
       },
       {
         "tag": "girls/fingering-masturbation",
-        "models_online": 175
+        "models_online": 179
+      },
+      {
+        "tag": "girls/recordable-privates",
+        "models_online": 177
       },
       {
         "tag": "girls/dirty-talk",
-        "models_online": 174
+        "models_online": 176
       },
       {
         "tag": "girls/dirty-talk-sexting",
-        "models_online": 174
+        "models_online": 176
       }
     ],
     "couples": [
       {
         "tag": "couples",
-        "models_online": 328
-      },
-      {
-        "tag": "couples/cam2cam",
-        "models_online": 309
+        "models_online": 317
       },
       {
         "tag": "couples/hd",
-        "models_online": 305
+        "models_online": 304
       },
       {
-        "tag": "couples/fingering",
-        "models_online": 273
+        "tag": "couples/cam2cam",
+        "models_online": 291
       },
       {
         "tag": "couples/masturbation",
-        "models_online": 271
+        "models_online": 266
       },
       {
         "tag": "couples/blowjob",
-        "models_online": 268
+        "models_online": 264
       },
       {
         "tag": "couples/doggy-style",
-        "models_online": 268
+        "models_online": 258
+      },
+      {
+        "tag": "couples/fingering",
+        "models_online": 253
       },
       {
         "tag": "couples/handy",
-        "models_online": 250
+        "models_online": 244
       },
       {
         "tag": "couples/dildo-or-vibrator",
-        "models_online": 247
-      },
-      {
-        "tag": "couples/recordable-publics",
-        "models_online": 246
+        "models_online": 239
       },
       {
         "tag": "couples/spanking",
-        "models_online": 240
-      },
-      {
-        "tag": "couples/sex-toys",
         "models_online": 238
       },
       {
@@ -244,32 +236,40 @@
         "models_online": 235
       },
       {
-        "tag": "couples/mobile",
-        "models_online": 230
-      },
-      {
-        "tag": "couples/interactive-toys",
-        "models_online": 227
-      },
-      {
-        "tag": "couples/topless",
-        "models_online": 226
-      },
-      {
-        "tag": "couples/dirty-talk",
-        "models_online": 225
-      },
-      {
-        "tag": "couples/sexting",
-        "models_online": 225
-      },
-      {
-        "tag": "couples/orgasm",
-        "models_online": 222
+        "tag": "couples/recordable-publics",
+        "models_online": 235
       },
       {
         "tag": "couples/striptease",
-        "models_online": 222
+        "models_online": 230
+      },
+      {
+        "tag": "couples/topless",
+        "models_online": 229
+      },
+      {
+        "tag": "couples/sex-toys",
+        "models_online": 226
+      },
+      {
+        "tag": "couples/orgasm",
+        "models_online": 218
+      },
+      {
+        "tag": "couples/interactive-toys",
+        "models_online": 216
+      },
+      {
+        "tag": "couples/mobile",
+        "models_online": 215
+      },
+      {
+        "tag": "couples/erotic-dance",
+        "models_online": 211
+      },
+      {
+        "tag": "couples/deepthroat",
+        "models_online": 210
       }
     ]
   }
